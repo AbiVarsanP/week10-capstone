@@ -3,3 +3,7 @@
 *.tfstate.*
 
 *.tfplan
+
+.venv/
+__pycache__/
+*.pyc
